@@ -316,3 +316,9 @@ html[dir=rtl] .what small { text-align: right; }
 .brand-empty { display: grid; justify-items: center; gap: 6px; padding: 40px 20px; border-radius: 30px; }
 .brand-empty h2 { margin: 0; }
 .addr, .pad p { white-space: pre-line; }
+
+/* ---- second hand: condition chips ---- */
+.conds { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.conds span, .conds bdi, .tags .cond { padding: 4px 10px; border-radius: 99px; background: rgb(255 255 255 / .16); font-size: 13px; font-weight: 500; }
+.tags .cond { background: rgb(47 210 122 / .2); box-shadow: inset 0 0 0 1px rgb(47 210 122 / .45); }
+.stock.second i { background: #ffd166; box-shadow: 0 0 10px #ffd166; }
