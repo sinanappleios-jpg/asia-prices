@@ -322,3 +322,9 @@ html[dir=rtl] .what small { text-align: right; }
 .conds span, .conds bdi, .tags .cond { padding: 4px 10px; border-radius: 99px; background: rgb(255 255 255 / .16); font-size: 13px; font-weight: 500; }
 .tags .cond { background: rgb(47 210 122 / .2); box-shadow: inset 0 0 0 1px rgb(47 210 122 / .45); }
 .stock.second i { background: #ffd166; box-shadow: 0 0 10px #ffd166; }
+
+/* ---- order form ---- */
+.flabel { margin-top: 8px; font-size: 14px; font-weight: 500; }
+.sims > button { flex: 1 1 0; }
+.boxtick { margin-top: 8px; background: rgb(0 0 0 / .18); border-radius: 18px; }
+.from-cart { margin: 10px 0 0; padding: 12px 14px; border-radius: 18px; background: rgb(255 255 255 / .1); font: 14px/1.7 Lexend, Vazirmatn, sans-serif; white-space: pre-wrap; }
