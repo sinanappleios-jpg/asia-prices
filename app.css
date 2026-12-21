@@ -342,11 +342,10 @@ html[dir=rtl] .what small { text-align: right; }
 .styles .acc-art { width: 40px; height: 40px; filter: none; }
 
 /* ---- gift ---- */
-.gift { display: flex; align-items: center; gap: 12px; margin: 10px 0 0; padding: 8px 14px 8px 8px; border-radius: 20px; background: linear-gradient(120deg, rgb(255 214 120 / .22), rgb(255 255 255 / .06)); box-shadow: inset 0 0 0 1px rgb(255 220 140 / .35); }
-.gift { padding: 6px 16px 6px 6px; }
-.gift img { width: 92px; height: 70px; object-fit: cover; border-radius: 15px; }
-.gift span { display: grid; gap: 1px; }
-.gift small { font-size: 13px; color: #ffe2a3; }
-.gift b { font-size: 16px; }
+.gift { display: grid; margin: 12px 0 0; padding: 0; overflow: hidden; border-radius: 24px; background: linear-gradient(160deg, rgb(176 150 255 / .28), rgb(255 255 255 / .06)); box-shadow: inset 0 0 0 1px rgb(214 200 255 / .45), 0 10px 30px rgb(110 80 220 / .25); }
+.gift img { display: block; width: 100%; aspect-ratio: 1000 / 470; object-fit: cover; object-position: 60% 40%; -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent); mask-image: linear-gradient(to bottom, #000 78%, transparent); }
+.gift span { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: -18px; padding: 0 16px 14px; position: relative; }
+.gift small { font-size: 14px; color: #e4dcff; }
+.gift b { font-size: 17px; letter-spacing: -.01em; }
 .sum strong.long { font-size: 22px; }
 .gift-line { color: #ffe2a3; }
