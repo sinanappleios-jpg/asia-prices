@@ -514,3 +514,13 @@ html[dir=rtl] .what small { text-align: right; }
 .intro-dots i { width: 8px; height: 8px; border-radius: 4px; background: rgb(255 255 255 / .3); transition: width .4s, background .4s; }
 .intro-dots i.on { width: 26px; background: #fff; } .intro-dots i.done { background: rgb(255 255 255 / .6); }
 @media (prefers-reduced-motion: reduce) { .intro *, .intro { animation: none !important; transition: none !important; } }
+
+/* home: pictures first, the price card opens when the picture is tapped */
+.slide-tap { display: contents; cursor: pointer; }
+.slab.open { animation: card-in .45s var(--spring); }
+@keyframes card-in { from { opacity: 0; translate: 0 18px; scale: .98; } }
+.tap-hint { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; width: calc(100% - 40px); margin: 6px auto 0; min-height: 52px; padding: 10px 18px; border-radius: 99px; background: rgb(255 255 255 / .1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); color: var(--soft); font-size: 15px; }
+.tap-hint span { color: #fff; font-weight: 600; }
+.tap-hint .icon { width: 18px; height: 18px; }
+.slab-end { height: 0; scroll-margin-bottom: calc(100px + env(safe-area-inset-bottom)); }
+@media (prefers-reduced-motion: reduce) { .slab.open { animation: none; } }
