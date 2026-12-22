@@ -550,3 +550,89 @@ html[dir=rtl] .what small { text-align: right; }
 /* the phones at the top stay a calm size on tall screens */
 .track-wrap { max-height: 290px; }
 .slide .art { inset: 18px 0 38px; width: 76%; height: calc(100% - 56px); }
+
+/* ───── first launch film ───── */
+.film { position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden; background: #050507; cursor: pointer; animation: film-out .6s ease 5s forwards; }
+@keyframes film-out { to { opacity: 0; scale: 1.06; } }
+.film-aura { position: absolute; inset: -20%; animation: aura-in 1.4s ease both; }
+.film-aura i { position: absolute; border-radius: 50%; filter: blur(70px); }
+.film-aura i:nth-child(1) { width: 70vmax; height: 70vmax; left: -25%; top: -15%; background: radial-gradient(#c88a3b, transparent 65%); animation: drift 9s ease-in-out infinite alternate; }
+.film-aura i:nth-child(2) { width: 60vmax; height: 60vmax; right: -25%; top: 20%; background: radial-gradient(#7d1d3d, transparent 65%); animation: drift 11s ease-in-out infinite alternate-reverse; }
+.film-aura i:nth-child(3) { width: 65vmax; height: 65vmax; left: 0; bottom: -30%; background: radial-gradient(#1f4f9e, transparent 65%); animation: drift 13s ease-in-out infinite alternate; }
+@keyframes aura-in { from { opacity: 0; } to { opacity: .8; } }
+
+/* the reel: real phones gliding past at different depths */
+.film-reel { position: absolute; inset: 0; animation: reel-out .9s ease 2.9s forwards; }
+.film-reel img { position: absolute; top: 50%; left: 50%; width: min(46vw, 230px); translate: -50% -50%; opacity: 0;
+  filter: drop-shadow(0 30px 40px rgb(0 0 0 / .55)); animation: glide 3.2s cubic-bezier(.45, .05, .35, 1) both; }
+.film-reel .r0 { --y: -28vh; --r: -12deg; animation-delay: .15s; }
+.film-reel .r1 { --y: 14vh; --r: 10deg; animation-delay: .45s; width: min(40vw, 200px); filter: blur(1.5px) drop-shadow(0 30px 40px rgb(0 0 0 / .5)); }
+.film-reel .r2 { --y: -6vh; --r: -4deg; animation-delay: .75s; width: min(54vw, 270px); }
+.film-reel .r3 { --y: 26vh; --r: 8deg; animation-delay: 1s; width: min(58vw, 290px); filter: blur(2px) drop-shadow(0 30px 40px rgb(0 0 0 / .5)); }
+.film-reel .r4 { --y: -20vh; --r: 14deg; animation-delay: 1.25s; width: min(38vw, 190px); filter: blur(3px); }
+.film-reel .r5 { --y: 6vh; --r: -10deg; animation-delay: 1.5s; width: min(44vw, 220px); }
+@keyframes glide {
+  0% { opacity: 0; transform: translate(70vw, var(--y)) rotate(calc(var(--r) * 2)) scale(.85); }
+  18% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-75vw, var(--y)) rotate(calc(var(--r) * -1)) scale(1); }
+}
+@keyframes reel-out { to { opacity: 0; filter: blur(14px); } }
+
+/* the drop of liquid glass: rises, wobbles, then settles into the app icon */
+.film-drop { position: relative; z-index: 2; display: grid; place-items: center; width: 150px; height: 150px; overflow: hidden;
+  border-radius: 50%; background: radial-gradient(120% 90% at 30% 20%, rgb(255 255 255 / .42), rgb(255 255 255 / .06) 55%, rgb(255 255 255 / .14));
+  -webkit-backdrop-filter: blur(6px) saturate(1.9) brightness(1.15); backdrop-filter: blur(6px) saturate(1.9) brightness(1.15);
+  box-shadow: inset 0 2px 1px rgb(255 255 255 / .85), inset 0 -10px 24px rgb(255 255 255 / .18), inset 0 0 0 1px rgb(255 255 255 / .35), 0 30px 60px rgb(0 0 0 / .45);
+  animation: drop 3.6s cubic-bezier(.3, .7, .2, 1) .5s both; }
+@keyframes drop {
+  0% { opacity: 0; transform: translateY(44vh) scale(.25); border-radius: 50%; }
+  22% { opacity: 1; }
+  45% { transform: translateY(-2vh) scale(1.08, .94); border-radius: 46% 54% 52% 48% / 55% 45% 55% 45%; }
+  58% { transform: translateY(1vh) scale(.96, 1.05); border-radius: 52% 48% 45% 55% / 45% 55% 48% 52%; }
+  70% { transform: translateY(0) scale(1); border-radius: 50%; }
+  86% { transform: translateY(-9vh) scale(.82); border-radius: 30%; }
+  100% { transform: translateY(-9vh) scale(.82); border-radius: 28%; }
+}
+.film-drop img { width: 78%; height: 78%; border-radius: 26%; opacity: 0; scale: .7; animation: logo-pop .7s cubic-bezier(.2, .9, .25, 1.3) 3.4s both; }
+@keyframes logo-pop { to { opacity: 1; scale: 1; } }
+.film-shine { position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgb(255 255 255 / .75) 50%, transparent 65%); translate: -120% 0; animation: shine 1s ease 4.1s both; z-index: 1; }
+@keyframes shine { to { translate: 120% 0; } }
+
+.film-title { position: absolute; z-index: 2; top: calc(50% + 40px); display: grid; justify-items: center; gap: 6px; color: #fff; text-align: center; }
+.film-title h1 { font-size: 40px; line-height: 1.1; opacity: 0; filter: blur(12px); translate: 0 18px; animation: title-in .9s cubic-bezier(.2, .8, .2, 1) 3.7s both; }
+.film-title p { font: 500 15px Lexend, sans-serif; color: rgb(255 255 255 / .72); letter-spacing: .04em; opacity: 0; animation: title-in .9s cubic-bezier(.2, .8, .2, 1) 4.05s both; }
+@keyframes title-in { to { opacity: 1; filter: blur(0); translate: 0 0; } }
+.film-skip { position: absolute; z-index: 3; top: calc(16px + env(safe-area-inset-top)); inset-inline-end: 18px; min-height: 40px; padding: 0 16px; border-radius: 20px; color: rgb(255 255 255 / .8); font: 500 14px Lexend, sans-serif; background: rgb(255 255 255 / .1); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .18); }
+@media (prefers-reduced-motion: reduce) {
+  .film-reel { display: none; }
+  .film-drop { border-radius: 28%; transform: translateY(-9vh) scale(.82); }
+  .film-drop img, .film-title h1, .film-title p { opacity: 1; scale: 1; filter: none; translate: 0 0; }
+}
+
+/* ───── first launch: language and notifications ───── */
+.intro { grid-template-rows: auto 1fr auto; }
+.intro.step--1 { padding: 0; grid-template-rows: 1fr; }
+.intro-top { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; color: #fff; font-weight: 700; font-size: 17px; animation: card-in .7s ease both; }
+.intro-top img { width: 38px; height: 38px; border-radius: 11px; box-shadow: 0 8px 20px rgb(0 0 0 / .4); }
+.intro-globe { display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; background: rgb(255 255 255 / .12); box-shadow: inset 0 1px 0 rgb(255 255 255 / .6), inset 0 0 0 1px rgb(255 255 255 / .15), 0 18px 40px rgb(0 0 0 / .35); }
+.intro-globe svg { width: 42px; height: 42px; fill: none; stroke: #fff; stroke-width: 1.5; animation: spin-slow 12s linear infinite; }
+@keyframes spin-slow { to { rotate: 360deg; } }
+.intro-tri { display: grid; gap: 2px; font-size: 24px; }
+.intro-tri span:nth-child(2) { font-size: 17px; color: rgb(255 255 255 / .75); }
+.intro-tri span:nth-child(3) { font: 500 15px Lexend, sans-serif; color: rgb(255 255 255 / .6); }
+.intro-langs button { justify-content: flex-start; gap: 14px; }
+.intro-langs button i { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; font-style: normal; font-weight: 700; font-size: 18px; background: rgb(255 255 255 / .16); box-shadow: inset 0 1px 0 rgb(255 255 255 / .5); flex: none; }
+.intro-langs button span { margin-inline-start: auto; }
+.intro-langs button[aria-pressed=true] i { background: #111; color: #fff; }
+.intro-banner { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border-radius: 24px; text-align: start; color: #fff;
+  background: rgb(255 255 255 / .16); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .55), inset 0 0 0 1px rgb(255 255 255 / .16), 0 16px 34px rgb(0 0 0 / .35);
+  animation: banner-in 1s cubic-bezier(.2, .9, .25, 1.15) .35s both; margin-bottom: 4px; }
+.intro-banner img { width: 40px; height: 40px; border-radius: 11px; flex: none; }
+.intro-banner div { display: grid; gap: 2px; min-width: 0; }
+.intro-banner b { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; }
+.intro-banner small { font-weight: 400; color: rgb(255 255 255 / .6); font-size: 12px; }
+.intro-banner span { font-size: 14px; color: rgb(255 255 255 / .85); line-height: 1.5; }
+@keyframes banner-in { from { opacity: 0; translate: 0 -40px; scale: .92; } }
+.intro-bell.ok svg { stroke: #fff; stroke-width: 2.4; }
