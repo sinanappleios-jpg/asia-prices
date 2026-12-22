@@ -97,5 +97,8 @@ h1 { margin: 0; font-size: 20px; } h4 { margin: 18px 0 10px; font-size: 15px; }
 .prow.bad .pin { box-shadow: inset 0 0 0 2px var(--red); } .prow.bad .pin i { color: var(--red); }
 .stock { min-height: 40px; border-radius: 20px; background: rgb(52 199 89 / .16); box-shadow: inset 0 0 0 1px rgb(52 199 89 / .5); color: #8ff0a8; font-size: 14px; font-weight: 600; }
 .stock.out { background: rgb(255 107 94 / .14); box-shadow: inset 0 0 0 1px rgb(255 107 94 / .5); color: #ffb3aa; }
-.prow.sold .cname, .prow.sold .dot { opacity: .45; }
+.prow.sold { margin: 2px -8px; padding: 0 8px; border-radius: 16px; background: rgb(0 0 0 / .45); }
+.prow.sold .dot { opacity: .4; } .prow.sold .cname > span { opacity: .5; }
+.cname { display: grid; } .cname small { color: #ffb3aa; font: 600 12px/1.3 Vazirmatn, sans-serif; }
+.prow.sold .pin { opacity: .45; }
 @media (max-width: 360px) { .prow { grid-template-columns: 12px 1fr 128px 64px; gap: 8px; } }
