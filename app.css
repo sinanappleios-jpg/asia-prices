@@ -99,11 +99,11 @@ img { display: block; }
 .art.drawn { display: grid; place-items: center; aspect-ratio: auto; }
 .art-svg { height: 100%; width: auto; max-width: 100%; display: block; }
 @keyframes arrive { from { opacity: 0; scale: .96; } }
-/* the stage: each new phone or colour rises in out of a soft blur */
-.slide .art { animation: rise 1.1s ease-in-out backwards; transition: scale .6s cubic-bezier(.2, .8, .2, 1), opacity .6s ease; }
+/* the stage: each new phone or colour fades in softly */
+.slide .art { animation: soft-fade 1.1s ease-in-out backwards; transition: scale .6s cubic-bezier(.2, .8, .2, 1), opacity .6s ease; }
 /* while sliding, the phone that arrives comes forward and the one leaving steps back */
 .slide[aria-hidden=true] .art { scale: .9; opacity: .55; }
-@keyframes rise { from { opacity: 0; } }
+@keyframes soft-fade { from { opacity: 0; } }
 
 .slide .big { animation: big-in 1.1s ease-in-out backwards; }
 @keyframes big-in { from { opacity: 0; } }
