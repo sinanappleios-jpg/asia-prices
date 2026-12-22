@@ -666,3 +666,4 @@ html[dir=rtl] .what small { text-align: right; }
 .w-co li .w-logo { grid-row: span 2; }
 .w-co li b { align-self: end; }
 .w-co li small { align-self: start; }
+.w-co li small { font-family: inherit; font-size: 14px; }
