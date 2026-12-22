@@ -533,7 +533,7 @@ html[dir=rtl] .what small { text-align: right; }
 .slab-end { height: 0; scroll-margin-bottom: calc(100px + env(safe-area-inset-bottom)); }
 @media (prefers-reduced-motion: reduce) { .slab.open { animation: none; } }
 /* pictures keep their usual size while the card is closed */
-.stage:has(.tap-hint) .track-wrap { flex: 0 0 auto; height: max(230px, calc(100svh - 561px)); }
+.stage:has(.tap-hint) .track-wrap { flex: 0 0 auto; height: clamp(220px, calc(100svh - 561px), 290px); }
 .stage:has(.tap-hint) { min-height: 0; padding-bottom: 10px; }
 /* the picture's shadow fades out instead of ending in a hard line */
 .slide { -webkit-mask: linear-gradient(#000 calc(100% - 30px), transparent); mask: linear-gradient(#000 calc(100% - 30px), transparent); }
@@ -547,3 +547,6 @@ html[dir=rtl] .what small { text-align: right; }
 .map-btn { display: grid; place-items: center; min-height: 46px; border-radius: 23px; font-weight: 600; font-size: 15px; }
 .rate-reset { color: #fff; text-decoration: underline; font-size: inherit; padding: 0 2px; }
 .rate-src { color: var(--soft); }
+/* the phones at the top stay a calm size on tall screens */
+.track-wrap { max-height: 290px; }
+.slide .art { inset: 18px 0 38px; width: 76%; height: calc(100% - 56px); }
