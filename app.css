@@ -99,6 +99,15 @@ img { display: block; }
 .art.drawn { display: grid; place-items: center; aspect-ratio: auto; }
 .art-svg { height: 100%; width: auto; max-width: 100%; display: block; }
 @keyframes arrive { from { opacity: 0; scale: .96; } }
+/* the stage: each new phone or colour rises in out of a soft blur */
+.slide .art { animation: rise .9s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes rise {
+  0% { opacity: 0; scale: .88; translate: 0 22px; rotate: -3deg; filter: blur(14px) drop-shadow(0 26px 26px rgb(0 0 0 / .42)); }
+  60% { opacity: 1; filter: blur(0) drop-shadow(0 26px 26px rgb(0 0 0 / .42)); }
+  100% { opacity: 1; scale: 1; translate: 0 0; rotate: 0deg; filter: drop-shadow(0 26px 26px rgb(0 0 0 / .42)); }
+}
+.slide .big { animation: big-in 1s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes big-in { from { opacity: 0; letter-spacing: .08em; } }
 .big { position: absolute; inset: 0; display: grid; place-items: center; padding-bottom: 14%; font: 800 min(52vw, 230px)/1 Lexend, sans-serif; letter-spacing: -.06em; color: color-mix(in oklab, var(--glow) 62%, #fff); opacity: .3; direction: ltr; white-space: nowrap; pointer-events: none; -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 72%); mask-image: linear-gradient(to bottom, #000 30%, transparent 72%); }
 .big[data-len="3"] { font-size: min(44vw, 200px); }
 .big[data-len="4"], .big[data-len="5"], .big[data-len="6"] { font-size: min(34vw, 160px); }
