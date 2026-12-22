@@ -660,3 +660,9 @@ html[dir=rtl] .what small { text-align: right; }
 .w-logo i { font: 700 16px Lexend, sans-serif; color: #111; font-style: normal; }
 .w-logo img + i { visibility: hidden; }
 .w-logo img[style*="none"] + i { visibility: visible; }
+.w-logo { width: 92px; height: 52px; }
+.w-logo img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.w-co li { grid-template-columns: auto 1fr; row-gap: 2px; }
+.w-co li .w-logo { grid-row: span 2; }
+.w-co li b { align-self: end; }
+.w-co li small { align-self: start; }
