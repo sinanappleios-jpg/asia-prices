@@ -519,11 +519,13 @@ html[dir=rtl] .what small { text-align: right; }
 .slide-tap { display: contents; cursor: pointer; }
 .slab.open { animation: card-in .45s var(--spring); }
 @keyframes card-in { from { opacity: 0; translate: 0 18px; scale: .98; } }
-.tap-hint { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; width: calc(100% - 40px); margin: 6px auto 0; min-height: 52px; padding: 10px 18px; border-radius: 99px; background: rgb(255 255 255 / .1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); color: var(--soft); font-size: 15px; }
+.tap-hint { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; width: calc(100% - 40px); margin: 24px auto 0; min-height: 52px; padding: 10px 18px; border-radius: 99px; background: rgb(255 255 255 / .1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); color: var(--soft); font-size: 15px; }
 .tap-hint span { color: #fff; font-weight: 600; font-size: 17px; }
 .tap-hint .icon { width: 18px; height: 18px; }
 .slab-end { height: 0; scroll-margin-bottom: calc(100px + env(safe-area-inset-bottom)); }
 @media (prefers-reduced-motion: reduce) { .slab.open { animation: none; } }
 /* pictures keep their usual size while the card is closed */
 .stage:has(.tap-hint) .track-wrap { flex: 0 0 auto; height: max(230px, calc(100svh - 561px)); }
-.stage:has(.tap-hint) { min-height: 0; }
+.stage:has(.tap-hint) { min-height: 0; padding-bottom: 10px; }
+/* the picture's shadow fades out instead of ending in a hard line */
+.slide { -webkit-mask: linear-gradient(#000 calc(100% - 30px), transparent); mask: linear-gradient(#000 calc(100% - 30px), transparent); }
