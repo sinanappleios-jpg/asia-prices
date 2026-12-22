@@ -545,3 +545,5 @@ html[dir=rtl] .what small { text-align: right; }
 .shop-where p b { font-size: 17px; }
 .shop-where p span { color: var(--soft); font-size: 15px; }
 .map-btn { display: grid; place-items: center; min-height: 46px; border-radius: 23px; font-weight: 600; font-size: 15px; }
+.rate-reset { color: #fff; text-decoration: underline; font-size: inherit; padding: 0 2px; }
+.rate-src { color: var(--soft); }
