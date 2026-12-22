@@ -524,3 +524,6 @@ html[dir=rtl] .what small { text-align: right; }
 .tap-hint .icon { width: 18px; height: 18px; }
 .slab-end { height: 0; scroll-margin-bottom: calc(100px + env(safe-area-inset-bottom)); }
 @media (prefers-reduced-motion: reduce) { .slab.open { animation: none; } }
+/* pictures keep their usual size while the card is closed */
+.stage:has(.tap-hint) .track-wrap { flex: 0 0 auto; height: max(230px, calc(100svh - 561px)); }
+.stage:has(.tap-hint) { min-height: 0; }
