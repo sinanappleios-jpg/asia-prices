@@ -102,3 +102,14 @@ h1 { margin: 0; font-size: 20px; } h4 { margin: 18px 0 10px; font-size: 15px; }
 .cname { display: grid; } .cname small { color: #ffb3aa; font: 600 12px/1.3 Vazirmatn, sans-serif; }
 .prow.sold .pin { opacity: .45; }
 @media (max-width: 360px) { .prow { grid-template-columns: 12px 1fr 128px 64px; gap: 8px; } }
+
+.seg.three { grid-template-columns: 1fr 1fr 1fr; margin-top: 10px; }
+.vhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 6px 0 2px; }
+.vhead .vtag { margin: 0; }
+.vis { min-height: 34px; padding: 0 12px; border-radius: 17px; font-size: 13px; font-weight: 600; background: rgb(255 255 255 / .07); color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
+.vis.on { background: rgb(52 199 89 / .16); color: #8ff0a8; box-shadow: inset 0 0 0 1px rgb(52 199 89 / .5); }
+.qvar.hidden .prow { opacity: .5; }
+.qgroup .live { margin-inline-start: auto; padding: 3px 10px; border-radius: 10px; background: rgb(52 199 89 / .16); color: #8ff0a8; font-size: 12px; font-weight: 600; }
+.addvar { width: 100%; min-height: 40px; margin-top: 8px; border-radius: 14px; border: 1px dashed var(--line); color: var(--soft); font-size: 14px; }
+.varform { display: grid; grid-template-columns: 1fr 1fr 1fr auto auto; gap: 6px; margin-top: 8px; }
+.varform input { min-height: 40px; padding: 0 10px; font-size: 14px; }
