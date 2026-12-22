@@ -644,3 +644,19 @@ html[dir=rtl] .what small { text-align: right; }
 .ready-note { text-align: center; }
 .ready-note pre { white-space: pre-wrap; font: inherit; font-size: 14px; color: var(--soft); margin: 0; }
 .ready-tick { display: grid; place-items: center; width: 74px; height: 74px; margin: 0 auto; border-radius: 50%; background: rgb(52 199 89 / .9); color: #fff; font-size: 38px; font-weight: 800; box-shadow: 0 14px 30px rgb(52 199 89 / .35); animation: logo-in .8s cubic-bezier(.2,.9,.25,1.3) both; }
+/* company warranty */
+.w-lead { line-height: 1.8; color: var(--soft); }
+.w-cos { display: grid; gap: 12px; margin-top: 12px; }
+.w-co { padding: 14px; border-radius: 22px; background: rgb(255 255 255 / .07); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12); }
+.w-co header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.w-co header b { font: 700 18px Lexend, sans-serif; }
+.w-co header span { color: var(--soft); font-size: 14px; }
+.w-co ul { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.w-co li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 8px; border-radius: 16px; background: rgb(255 255 255 / .06); }
+.w-co li b { font: 600 16px Lexend, sans-serif; }
+.w-co li small { color: var(--soft); font: 500 13px Lexend, sans-serif; }
+.w-logo { position: relative; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: #fff; overflow: hidden; }
+.w-logo img { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; }
+.w-logo i { font: 700 16px Lexend, sans-serif; color: #111; font-style: normal; }
+.w-logo img + i { visibility: hidden; }
+.w-logo img[style*="none"] + i { visibility: visible; }
