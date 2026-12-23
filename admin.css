@@ -129,3 +129,14 @@ h1 { margin: 0; font-size: 20px; } h4 { margin: 18px 0 10px; font-size: 15px; }
 .state { padding: 3px 10px; border-radius: 99px; font-size: 13px; background: rgb(255 255 255 / .1); }
 .state.new { background: rgb(255 196 0 / .2); color: #ffd25e; }
 .state.ready { background: rgb(52 199 89 / .2); color: #7ef0a0; }
+
+/* broadcast notifications */
+.card.push { display: grid; gap: 14px; padding: 18px; }
+.card.push h2 { font-size: 18px; margin: 0; }
+textarea { width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: rgb(0 0 0 / .35); font: inherit; color: inherit; resize: vertical; }
+textarea:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+.push .warn { margin: 0; padding: 10px 14px; border-radius: 14px; background: rgb(255 159 10 / .14); color: #ffcf7a; font-size: 14px; }
+.push .preview { display: grid; gap: 2px; padding: 12px 14px; border-radius: 18px; background: rgb(255 255 255 / .1); box-shadow: inset 0 1px 0 rgb(255 255 255 / .2); }
+.push .preview span { color: var(--soft); font-size: 14px; white-space: pre-wrap; }
+.card:not(.push):has(> b) { padding: 14px 16px; display: grid; gap: 4px; }
+.card > p[dir] { margin: 0; white-space: pre-wrap; }
